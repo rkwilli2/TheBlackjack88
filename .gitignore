@@ -1,0 +1,11 @@
+.git
+.gitattributes
+
+.settings
+.classpath
+.project
+bin
+
+.env
+resources
+TODO.txt
